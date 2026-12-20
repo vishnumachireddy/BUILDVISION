@@ -1,10 +1,11 @@
+import os
 from datetime import datetime, timedelta
 from typing import Optional
 from jose import JWTError, jwt
 from passlib.context import CryptContext
 
-# Configuration - In production use env variables
-SECRET_KEY = "SUPER_SECRET_CONSTRUCTIQ_KEY_DO_NOT_LEAK"
+# Configuration - always set SECRET_KEY via environment variable in production
+SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-in-production")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7 # 1 week
 

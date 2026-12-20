@@ -8,7 +8,6 @@ shapely
 reportlab
 python-jose[cryptography]
 passlib[bcrypt]
-sqlalchemy
 groq
 opencv-python-headless
 pytesseract
