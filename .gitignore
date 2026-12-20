@@ -22,3 +22,10 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+# Local databases & production env overrides
+*.db
+*.sqlite
+*.sqlite3
+.env.production
+.env.local
